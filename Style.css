@@ -30,8 +30,9 @@ body {
     font-family: 'RobotoMedium', sans-serif;
 }
 
-.sample-title
+.About-Me-Title
 {
+    margin-top: 45px;
     font-family: 'Times New Roman', sans-serif;
     font-size: 24px;
     margin-left: 0px;
@@ -182,15 +183,16 @@ nav {
     flex-direction: column;
     align-items: center;
     padding: 60px 5%;
-    background-color: #f4e1d8;
-    text-align: center;
+    color: #f4e1d8;
+    text-align: left;
 }
 
 #contact h2 {
     font-family: 'Times New Roman', sans-serif;
     font-size: 32px;
     margin-bottom: 20px;
-    margin-left: 50px;
+    text-align: center;
+    color: #f4e1d8;
 }
 
 /*Wrapping*/
@@ -307,3 +309,24 @@ html {
     padding: 20px;             /* Space between the text and the border */
     border-radius: 8px;        /* Optional: Slightly rounded corners */
     max-width: 600px;          /* Optional: Keeps the box from stretching too wide */}
+
+#research-agenda h3 {
+    display: flex;
+    justify-content: center;
+   font-family: 'Times New Roman', sans-serif;
+    font-size: 30px;
+    align-items: center;
+    padding: 10px 5%;
+    color: #4A3F35;
+    text-align: Center;
+}
+    #research-agenda p {
+    display: flex;
+    justify-content: center;
+   font-family: 'Times New Roman', sans-serif;
+    font-size: 20px;
+    align-items: center;
+    padding: 10px 5%;
+    color: #4A3F35;
+    text-align: left;
+}
