@@ -26,8 +26,15 @@ body {
 }
 
 #title {
-    margin: 0;
+    margin-left: 10px;
     font-family: 'RobotoMedium', sans-serif;
+}
+
+.sample-title
+{
+    font-family: 'Times New Roman', sans-serif;
+    font-size: 24px;
+    margin-left: 0px;
 }
 
 nav {
@@ -142,3 +149,161 @@ nav {
         border: 2px solid #4A3F35;
     }
 }
+
+/*portrait*/
+.header-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.header-brand h1 {
+  margin: 0;
+}
+
+.portrait {
+    width: min(400px, 80vw);
+    height: 450px;
+    margin: 30px auto 0;
+    overflow: hidden;
+}
+
+.portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+/* Contact Section */
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 5%;
+    background-color: #f4e1d8;
+    text-align: center;
+}
+
+#contact h2 {
+    font-family: 'Times New Roman', sans-serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+}
+
+/*Wrapping*/
+.site.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-left: 20px;
+}
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.header-brand h1 {
+    margin: 0;
+}
+
+nav {
+    align-self: flex-start;
+}
+
+.site-header {
+    padding: 70px 5%;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.header-top h1 {
+    margin: 10px 0;
+}
+
+.header-top nav {
+    position: static;
+    display: block;
+    justify-content: flex-end;
+    background-color: transparent;
+}
+
+.header-top .nav-links {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0;
+    align-items: center;
+    list-style: none;
+}
+
+.design-quote {
+  max-width: 850px;
+  margin: 30px auto 28px;
+  padding: 16px 22px;
+  border-left: 4px solid #8b5945;
+  background: #fffaf6;
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.design-quote cite {
+  display: block;
+  margin-top: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  font-style: normal;
+}
+
+.editorial-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.about-part {
+    padding: 20px 0;
+    border-top: 1px solid #d9beb0;
+}
+
+.about-part h3 {
+    margin: 8px 0;
+    color: #8b5945;
+    font-size: 1.25rem;
+}
+
+.about-part p {
+    line-height: 1.8;
+}
+
+.about-part p + p {
+    margin-top: 12px;
+}
+
+.topic {
+    color: #8b5945;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.brown-box {
+    border: 2px solid #8B4513; /* Brown border (SaddleBrown) */
+    background-color: #FAF0E6; /* Optional: Light tan/linen background */
+    padding: 20px;             /* Space between the text and the border */
+    border-radius: 8px;        /* Optional: Slightly rounded corners */
+    max-width: 600px;          /* Optional: Keeps the box from stretching too wide */}
